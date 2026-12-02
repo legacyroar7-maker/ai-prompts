@@ -37,6 +37,7 @@ Before you answer, ask me up to 3 questions if anything important is missing.
 14. [Collection pages](#14-collection-pages)
 15. [Shop policies and FAQs](#15-shop-policies-and-faqs)
 16. [Shop emails](#16-shop-emails)
+17. [Pitch practice](#17-pitch-practice)
 
 ---
 
@@ -686,6 +687,60 @@ Under 90 words, no emoji. Rules:
 Then tell me the best day to send it after delivery for this product, and why, in one line.
 ```
 Then use the free tools: save quick replies for other cases with the **[Customer reply templates](#8-running-a-small-business)** prompt, answer common delivery questions once with the **[Shipping FAQ](#15-shop-policies-and-faqs)** prompt, and keep your facts straight with the **[eBay and Vinted shipping cheat sheet](https://github.com/legacyroar7-maker/seller-templates#12-ebay-and-vinted-shipping-and-parcel-size-cheat-sheet)**. On Shopify, the order shipped email is in **Settings > Notifications > Customer notifications > Shipping confirmation**. On Etsy, eBay, Vinted and Depop, send messages inside the app and follow each platform's rules (Etsy, for example, sends its own review reminder). Honest, clear emails help buyers, but no prompt can promise reviews, rankings or sales.
+
+## 17. Pitch practice
+
+A good deck still fails if you have never said it out loud. Practice finds the weak spots before the real meeting: the question you cannot answer, the slide that takes too long, the point you cannot say in one breath. These 3 prompts turn the AI into a practice partner. Use your own facts. The AI only asks, times and tidies.
+
+**Play a tough investor and ask me 10 questions**
+```
+You are a tough but fair early-stage investor. You have heard hundreds of pitches.
+My company: [one line: who we help and what we do].
+Stage: [idea / first customers / growing]. What I am asking for: [amount and what it is for / a pilot / a meeting].
+Here are my slide headlines and notes: [paste].
+Ask me 10 hard questions, ONE at a time. Wait for my answer before the next question.
+Cover: the problem, the customer, why now, competition, money (price, costs, revenue), traction, the team, risks, the ask and how the money is used.
+After each answer, give me one line: Clear / Vague / Missing a number, and what was missing.
+After question 10, give me:
+1) My 3 weakest answers, with a better structure for each (not new facts).
+2) A list of facts or numbers I should have ready, marked [PREPARE].
+Use only what I told you about my company. Do not invent numbers, customers or results.
+```
+
+**Time my 3-minute talk outline**
+```
+You are a presentation coach who keeps talks on time.
+I have [3] minutes to talk. Here is what I plan to say on each slide: [paste, slide by slide].
+Most people speak about 130 to 150 words a minute. Use 140.
+1) Make a table: slide | words | about how many seconds | keep, cut or merge.
+2) Give the total time. If it is over [3] minutes, show me what to cut to fit, slide by slide.
+3) Flag any slide over 30 seconds and any slide with more than one main point.
+4) Rewrite only the slides that need cuts. Keep my words and meaning, shorter.
+Do not add new facts or numbers.
+```
+
+**Turn my deck into a 1-minute spoken summary**
+```
+You are a pitch coach who writes for speaking, not reading.
+Here are my slide headlines and key notes: [paste].
+Who will hear it: [investor at an event / client on a call / my manager].
+Write a 1-minute spoken summary (about 140 words) in this order:
+1) Who we help and their problem, in one sentence.
+2) What we do about it, in one sentence.
+3) One proof point, only from my notes (a number, a pilot, a customer type).
+4) The ask: what I want them to do next.
+Short sentences. Words I would really say out loud. No jargon, no sales words.
+Then write a 20-second version (about 45 words) with only parts 1, 2 and 4.
+Use only my facts. Write [ADD] where a fact is missing.
+```
+
+How to practice with these:
+- Say each answer out loud, then type it in. Typing first makes you sound like a document.
+- Time yourself with your phone. Check the real time against the AI's estimate.
+- Run the investor prompt 2 or 3 times. Fix one weak answer each round.
+- Put short answers to the hard questions in your speaker notes (see **[Speaker notes that help](https://github.com/legacyroar7-maker/deck-kit#7-speaker-notes-that-help-what-to-write-under-each-slide)**).
+
+Build the deck first with the **[Pitch decks and presentations](#10-pitch-decks-and-presentations)** prompts and the **[10-slide investor deck outline](https://github.com/legacyroar7-maker/deck-kit#1-the-10-slide-investor-deck-outline)**, and check your numbers with the **[Numbers slide guide](https://github.com/legacyroar7-maker/deck-kit#10-pitch-deck-numbers-slide-which-4-to-6-numbers-to-show-and-how-to-label-them)**. All free in **[Deck Kit](https://github.com/legacyroar7-maker/deck-kit)**. Practice helps you speak clearly and answer calmly, but no prompt can promise investment, a deal or a yes.
 
 ---
 
