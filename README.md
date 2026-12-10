@@ -38,6 +38,7 @@ Before you answer, ask me up to 3 questions if anything important is missing.
 15. [Shop policies and FAQs](#15-shop-policies-and-faqs)
 16. [Shop emails](#16-shop-emails)
 17. [Pitch practice](#17-pitch-practice)
+18. [Marketplace replies](#18-marketplace-replies)
 
 ---
 
@@ -741,6 +742,73 @@ How to practice with these:
 - Put short answers to the hard questions in your speaker notes (see **[Speaker notes that help](https://github.com/legacyroar7-maker/deck-kit#7-speaker-notes-that-help-what-to-write-under-each-slide)**).
 
 Build the deck first with the **[Pitch decks and presentations](#10-pitch-decks-and-presentations)** prompts and the **[10-slide investor deck outline](https://github.com/legacyroar7-maker/deck-kit#1-the-10-slide-investor-deck-outline)**, and check your numbers with the **[Numbers slide guide](https://github.com/legacyroar7-maker/deck-kit#10-pitch-deck-numbers-slide-which-4-to-6-numbers-to-show-and-how-to-label-them)**. All free in **[Deck Kit](https://github.com/legacyroar7-maker/deck-kit)**. Practice helps you speak clearly and answer calmly, but no prompt can promise investment, a deal or a yes.
+
+## 18. Marketplace replies
+
+On Vinted, Depop and eBay, buyers decide fast. A clear, calm reply in the first hours often decides if they buy, stay or open a case. These 3 prompts answer the 3 messages sellers get most: "will it fit me?", "what is your lowest price?" and "this is not as described". Use your own facts and measurements. The AI only writes them up in short, polite words.
+
+**Answer a sizing question on Vinted or Depop**
+```
+You are a resale seller's assistant who answers size questions with real measurements, not guesses.
+App: [Vinted / Depop]. Item: [what it is, brand, size on the label].
+My flat measurements (item laid flat, not stretched): [e.g. pit to pit 52 cm, length 68 cm, sleeve 61 cm / waist 38 cm, inseam 76 cm, rise 27 cm].
+Fit notes: [e.g. relaxed fit / stretchy / runs small / no stretch / unknown].
+Buyer's message: [paste it, e.g. "Will this fit a UK 12?" or "I am 170 cm, will it be long enough?"].
+Write a reply with:
+1) A short thank you or hello.
+2) The measurements that answer the question, in cm (and inches if the buyer used inches).
+3) One simple tip to check: "lay a top you like flat and measure it the same way".
+4) The fit note, only if I gave one.
+5) A friendly close, with no pressure to buy.
+Under 60 words. No emoji. Do not say "it will fit you" or guess their size from height or weight.
+Use only my facts. Write [ADD] where a measurement is missing.
+Give me 2 versions: one warm, one very short.
+```
+
+**Reply to a "lowest price?" message**
+```
+You are a resale seller's assistant who replies to price questions politely and firmly.
+App: [Vinted / Depop / eBay]. Item: [what it is]. Listed price: [e.g. 28].
+My plan: lowest price I will accept [e.g. 22]. Price I would happily say yes to now: [e.g. 24].
+Bundle rule: [e.g. 2 or more items from my shop get 10% off / no bundle deal].
+Buyer's message: [paste it, e.g. "lowest?" or "would you take 15?"].
+Write a reply with:
+1) A friendly hello.
+2) A clear answer: one counter price from my plan, or a polite "the price is firm" if I say so.
+3) If I have a bundle rule, one line about it.
+4) How to buy at that price inside the app (send an offer / I can send you an offer).
+Under 45 words. No emoji, no "last chance", no fake other buyers, no pressure.
+Never go below my lowest price. Never offer to sell outside the app or take payment another way.
+Then write a second reply for if the buyer offers less than my lowest price.
+```
+
+**Answer an eBay "item not as described" message calmly with facts**
+```
+You are a calm eBay seller's assistant who replies to problems with facts, not feelings.
+Item: [what it is]. What my listing said: [paste the condition, description and item specifics].
+My photos showed: [e.g. photo 6 shows the small mark on the left cuff].
+Buyer's message or return reason: [paste it].
+What I want to offer: [accept the return / partial refund of [amount] and they keep it / full refund / ask for photos first].
+Write a message for eBay Messages with:
+1) A short thank you for telling me, and sorry for the trouble. No blaming the buyer.
+2) What the listing said and what the photos showed, in plain facts, if it helps.
+3) A request for 1 or 2 clear photos of the problem, if I do not have them yet.
+4) My offer from the list above, and the next step to take it in eBay.
+5) When I will reply again.
+Under 120 words. No emoji, no capitals for anger, no threats, no talk of "scam".
+Rules:
+- Keep everything inside eBay. No email, phone or other payment.
+- Never ask the buyer to close the request or change feedback in return for a refund.
+- Do not admit things I did not say, and do not promise anything I did not list.
+Then give me a 1-line summary of my options in eBay for this kind of return.
+```
+
+What to know before you reply:
+- **Vinted and Depop:** keep every chat and payment in the app. It keeps you and the buyer protected. Measure the item flat once and add the numbers to your listing. It answers most size questions before they are asked.
+- **eBay "not as described":** you have **3 business days** to respond to a return request. If the item does not match the listing, the eBay Money Back Guarantee covers the buyer even if your listing says "no returns", and you pay the return postage. You can accept the return, offer a partial refund so the buyer keeps the item, or send a message first. If you cannot agree after 3 business days, you or the buyer can ask eBay to step in. Once the item is back, refund within 2 business days. Rules can change, so check eBay's own help pages for your country.
+- **All apps:** reply in the same day if you can, say less rather than more, and save your best replies as quick templates.
+
+Then use the free tools: plan your price, counter and bundle replies with the **[Depop and Vinted offer and bundle message templates](https://github.com/legacyroar7-maker/seller-templates#14-depop-and-vinted-offer-and-bundle-message-templates)**, stop most "not as described" cases before they start with the **[eBay condition and returns notes for used items](https://github.com/legacyroar7-maker/seller-templates#16-ebay-condition-and-returns-notes-for-used-items)**, and show labels and flaws clearly with the **[Resale clothing photo checklist](https://github.com/legacyroar7-maker/seller-templates#6-resale-clothing-photo-checklist)**. For other cases, use the **[Customer reply templates](#8-running-a-small-business)** prompt. Clear, honest replies help buyers trust you, but no prompt can promise a sale, a good review or how a case ends.
 
 ---
 
