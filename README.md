@@ -39,6 +39,7 @@ Before you answer, ask me up to 3 questions if anything important is missing.
 16. [Shop emails](#16-shop-emails)
 17. [Pitch practice](#17-pitch-practice)
 18. [Marketplace replies](#18-marketplace-replies)
+19. [Product videos](#19-product-videos)
 
 ---
 
@@ -809,6 +810,72 @@ What to know before you reply:
 - **All apps:** reply in the same day if you can, say less rather than more, and save your best replies as quick templates.
 
 Then use the free tools: plan your price, counter and bundle replies with the **[Depop and Vinted offer and bundle message templates](https://github.com/legacyroar7-maker/seller-templates#14-depop-and-vinted-offer-and-bundle-message-templates)**, stop most "not as described" cases before they start with the **[eBay condition and returns notes for used items](https://github.com/legacyroar7-maker/seller-templates#16-ebay-condition-and-returns-notes-for-used-items)**, and show labels and flaws clearly with the **[Resale clothing photo checklist](https://github.com/legacyroar7-maker/seller-templates#6-resale-clothing-photo-checklist)**. For other cases, use the **[Customer reply templates](#8-running-a-small-business)** prompt. Clear, honest replies help buyers trust you, but no prompt can promise a sale, a good review or how a case ends.
+
+## 19. Product videos
+
+A short video shows size, texture and how a product moves in a way photos cannot. These 3 prompts plan a 15-second reel, write the words on screen and write the caption. Film your own product with your own phone. The AI only plans and writes.
+
+**Plan a 15-second reel shot list from my product facts**
+```
+You are a short-video planner for online shops. You plan reels people can film with a phone.
+Product: [what it is]. Key facts: [size with numbers, material, colours or options, what it does].
+Who buys it and why: [who, and the moment they use it or the problem it solves].
+Where it will be posted: [Instagram Reels / TikTok / YouTube Shorts / Etsy listing video / Shopify product page].
+My setup: [phone, window light or lamp, background, props, hands only or a person on camera].
+Plan a 15-second vertical (9:16) video in 5 to 7 shots.
+For each shot give: time (e.g. 0-2 s) | what is on screen | camera move (still / slow push in / slow pan) | why a buyer needs it.
+Rules:
+1) Shot 1 (the first 2 seconds) shows the product clearly, in use or in motion. No logo intro, no black screen.
+2) Include one shot that shows size (in a hand or next to a common object) and one close-up of texture or detail.
+3) The last shot shows the whole product, still, for at least 2 seconds.
+4) Keep each shot 1.5 to 3 seconds. Only plan shots I can film with my setup.
+5) If it is an Etsy listing video, it plays with no sound, so the story must work without talking or music.
+6) Use only my facts. Mark anything you need from me as [ADD].
+Then list what to prepare before filming: product clean, props, light, lens wiped, phone set to vertical, 1080p or 4K.
+```
+
+**Write on-screen text under 7 words per shot**
+```
+You are a reel editor who writes short on-screen text that people can read in time.
+Product: [what it is]. Key facts: [size, material, colours, care, what is included].
+My shot list: [paste it, one line per shot with its time].
+Write one on-screen text line per shot. Rules:
+1) Under 7 words per line. Plain words a child understands.
+2) One idea per line. Each line adds something the picture alone does not show (a number, a material, a use).
+3) Line 1 says what it is or the problem it solves. The last line says the product name.
+4) No sales words ("best", "amazing", "must-have", "viral"), no ALL CAPS, no emoji, no fake urgency ("today only").
+5) Do not add facts I did not give. No claims about health, results or "everyone loves it".
+6) If a shot is shorter than 2 seconds, give it 4 words or fewer, or no text.
+Give me a table: shot | time | on-screen text | word count. Count the words and check twice.
+Then give me 2 other options for line 1, so I can pick the clearest.
+```
+
+**Write a short caption with plain search words**
+```
+You are a social media writer for an online shop. You write captions that say clearly what the product is.
+Product: [what it is]. Key facts: [size, material, colours, care, what is included].
+Where to buy: [e.g. shop link in bio / search my shop name on Etsy / my website name].
+Words my buyers would type to find it: [e.g. "sage green ceramic mug", "handmade mug gift"] (or write "suggest" and I will check them).
+Platform: [Instagram / TikTok / YouTube Shorts / Pinterest].
+Write a caption with:
+1) Line 1, under 12 words: what it is, in the words buyers search for. This is the part people see before "more".
+2) 2 or 3 short lines with real facts: size, material, care or what is included.
+3) One simple next step from "where to buy".
+4) 3 to 5 hashtags that describe the product. No general tags like #viral or #fyp.
+Rules: under 60 words before the hashtags. Plain words. No emoji walls, no ALL CAPS.
+Do not promise views, likes, sales or results. Do not add facts I did not give.
+Give me 2 versions, then list the search words you used so I can check they are true for my product.
+```
+
+What to know before you post:
+- **Film vertical:** Reels, TikTok and Shorts are vertical 9:16 (1080 x 1920 pixels). Hold the phone upright when you film. Cropping a wide video later cuts off the product.
+- **Etsy listing video:** 5 to 15 seconds, and Etsy plays it with no sound. Show the product moving or in use, not a slideshow of your photos.
+- **Shopify product page:** open the product in Shopify admin and add the video in **Media**, next to the photos. Keep it short and show the product clearly from the first second.
+- **Leave room for the app:** keep on-screen text and the product away from the bottom and the right edge, where the caption, buttons and profile name sit.
+- **Sound and music:** many people watch with the sound off, so the on-screen text should carry the message. Only use music you have the right to use, such as the app's own sound library inside that app.
+- **AI video tools:** if you use AI to make or edit clips, the product must still look exactly as it is (colour, size, finish). Some apps ask you to label AI-made content, so follow each app's rules.
+
+Then use the free tools: plan your photos and the bonus video shot with the **[Product photo shot list](https://github.com/legacyroar7-maker/seller-templates#8-product-photo-shot-list-for-etsy-and-shopify)**, turn specs into the benefits your on-screen text needs with the **[Fix my listing](#12-fix-my-listing)** prompts, and plan your still photos with the **[Product photos](#13-product-photos)** prompts. Clear, honest videos help buyers see what they get, but no prompt can promise views, likes or sales.
 
 ---
 
